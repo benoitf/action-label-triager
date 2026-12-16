@@ -1,0 +1,11 @@
+{
+  "name": "action-label-triager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test src --coverage",
+    "collect": "bun src/collect.ts",
+    "eval": "bun src/eval.ts",
+    "report": "bun src/report.ts"
+  }
+}
